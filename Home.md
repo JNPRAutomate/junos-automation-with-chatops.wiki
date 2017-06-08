@@ -1,1 +1,1 @@
-Welcome to the junos-automation-with-chatops-in-ams wiki!
+Welcome to the junos-automation-with-chatops wiki!
